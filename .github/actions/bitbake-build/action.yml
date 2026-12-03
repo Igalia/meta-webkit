@@ -44,6 +44,8 @@ runs:
         cp /local-host.conf ~/yocto-webkit-${{ inputs.repo_release }}/builds/
         ulimit -n 4096
         source sources/meta-webkit/.github/scripts/setup-environment ${{ inputs.bitbake_source }}
+        # pseudo 1.9.13 builds on Debian 11 hosts; drop once oe-core has it.
+        echo 'SRCREV:pn-pseudo-native = "26afebdaafa416eefa51553fc28d827719c5aed5"' >> conf/local.conf
         rm -rf tmp
         MAX_RETRIES=5
         export ${{ inputs.bitbake_prefix }}
