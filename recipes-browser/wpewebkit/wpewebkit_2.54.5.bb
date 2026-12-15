@@ -14,8 +14,8 @@ SRC_URI = "https://wpewebkit.org/releases/${BPN}-${PV}.tar.xz;name=tarball \
            file://0001-bmalloc-libpas-avoid-C-stdatomic-in-C-build.patch \
            "
 
-SRC_URI[tarball.sha256sum] = "1c26f099933666c14a87424907a67b0cb08263e8ea7c7065af644817c05051f7"
+SRC_URI[tarball.sha256sum] = "f9b8bad19d2873a5a433b2d69877319ad1d910cb10fce7d35e2ae8ac42f6f77c"
 
 SRCBRANCH:class-devupstream = "webkitglib/2.54"
 SRC_URI:class-devupstream = "git://github.com/WebKit/WebKit.git;protocol=https;branch=${SRCBRANCH}"
-SRCREV:class-devupstream = "eee64692bb843ec1a87d4a2f4b1dd5539a97a054"
+SRCREV:class-devupstream = "9210bc95b3f361491b2e5db814b4a6882807c7e0"
