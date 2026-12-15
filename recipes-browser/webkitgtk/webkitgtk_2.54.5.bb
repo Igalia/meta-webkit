@@ -48,7 +48,7 @@ DEPENDS = "curl \
 SRC_URI = "https://www.webkitgtk.org/releases/webkitgtk-${PV}.tar.xz;name=tarball;subdir=${BP};striplevel=1 \
            file://0001-bmalloc-libpas-avoid-C-stdatomic-in-C-build.patch \
            "
-SRC_URI[tarball.sha256sum] = "de57254e61b024d60f2a17455c7bcee50722a118f2b623afa0ad42ad1d2c0b6d"
+SRC_URI[tarball.sha256sum] = "006a84c92c71a7f168d4dce7db8b3cbe7bd92fe6cb5c87565cdbfd56aedbd7b1"
 
 inherit cmake lib_package pkgconfig perlnative python3native
 
